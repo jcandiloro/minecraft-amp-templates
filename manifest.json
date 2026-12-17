@@ -1,0 +1,13 @@
+{
+  "Id": "00000000-0000-0000-0000-000000000001",
+  "FriendlyName": "Minecraft Bedrock",
+  "Url": "https://github.com/jcandiloro/minecraft-amp-templates",
+  "Author": "jcandiloro",
+  "Templates": [
+    {
+      "Name": "Minecraft Bedrock",
+      "File": "minecraft-bedrock.kvp",
+      "Author": "CubeCoders"
+    }
+  ]
+}
